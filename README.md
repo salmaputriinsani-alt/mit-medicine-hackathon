@@ -4,6 +4,8 @@ A demo website for spotting health risks earlier in people with diabetes, with o
 
 > **This is a front-end demo, not a medical device.** The patients are fictional, the AI results come from simulated rules, and the evaluation figures are synthetic. No trained model runs in this repository.
 
+**[Open the live demo](https://mit-medicine-hackathon-l5ne.vercel.app)**
+
 ## What you can explore
 
 **Patient portal:** dashboard, health timeline, AI insights, eye screening, kidney health, care plan and appointments.
